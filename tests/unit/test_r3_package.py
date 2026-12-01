@@ -17,7 +17,7 @@ def test_hello_world(test_input, expected):
 @pytest.mark.parametrize(
     "numbers, expected",
     [
-        ([1, 2, 3, 4, 5], 999.0),
+        ([1, 2, 3, 4, 5], 3.0),
         ([5], 5.0),
         ([-1, -2, -3], -2.0),
         ([-2, 0, 2], 0.0),
